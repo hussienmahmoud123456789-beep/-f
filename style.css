@@ -1,0 +1,378 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #f5f8fc;
+    min-height: 100vh;
+     display:flex;
+    flex-direction: column;
+
+}
+
+.login-container {
+    background-color: white;
+    width: 350px;
+    padding: 35px;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+    margin: 50px auto;
+}
+
+.login-container h2 {
+    text-align: center;
+    color:#204b6b ;
+    margin-bottom: 25px;
+}
+
+.login-container form {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.login-container input {
+    padding: 12px;
+    border: 1px solid #cfd8e3;
+    border-radius: 6px;
+    font-size: 15px;
+}
+
+.login-container input:focus {
+    outline: none;
+    border-color:#204b6b ;
+}
+
+.login-container button {
+    padding: 12px;
+    background-color:#204b6b ;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+.login-container button:hover {
+    background-color:#204b6b ;
+}
+header {
+    width: 100%;
+    box-sizing: border-box ;
+    background-color:#204b6b ;
+    padding: 20px 50px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    color: white;
+    font-size: 28px;
+    font-weight: bold;
+}
+
+.links {
+    display: flex;
+    gap: 30px;
+}
+
+.links a {
+    color: white;
+    text-decoration: none;
+    font-size: 16px;
+}
+
+.links a:hover {
+    color: #dbeeff;
+}
+footer {
+    background-color:#204b6b ;
+    color: rgb(255, 255, 255);
+    text-align: center;
+    padding: 5px;
+    margin-top: auto;
+}
+.add-property {
+    padding: 40px 20px;
+    background-color: #f5f8fc;
+}
+
+.add-property .property-form {
+    width: 600px;
+    max-width: 100%;
+    margin: auto;
+    padding: 30px;
+    background-color: white;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+}
+
+.add-property h1 {
+    text-align: center;
+    color: #204b6b;
+    margin-bottom: 25px;
+}
+
+.add-property label {
+    display: block;
+    margin-top: 15px;
+    margin-bottom: 6px;
+}
+
+.add-property input,
+.add-property select,
+.add-property textarea {
+    width: 100%;
+    padding: 10px;
+    box-sizing: border-box;
+    border: 1px solid #cfd8e3;
+    border-radius: 6px;
+    font-size: 15px;
+}
+
+.add-property input:focus,
+.add-property select:focus,
+.add-property textarea:focus {
+    outline: none;
+    border-color: #204b6b;
+}
+
+.add-property textarea {
+    height: 100px;
+    resize: vertical;
+}
+
+.add-property button {
+    width: 100%;
+    padding: 12px;
+    margin-top: 20px;
+    background-color: #204b6b;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+.add-property button:hover {
+    background-color: #173a54;
+}
+/* My Properties Page */
+
+.my-properties {
+    width: 90%;
+    max-width: 1200px;
+    margin: 40px auto;
+}
+
+.my-properties > h2 {
+    text-align: center;
+    font-size: 32px;
+    margin-bottom: 10px;
+}
+
+.my-properties > p {
+    text-align: center;
+    color: #777;
+    margin-bottom: 30px;
+}
+
+.my-properties-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 25px;
+}
+
+.my-properties-header h3 {
+    font-size: 24px;
+}
+
+.add-property-btn {
+    display: inline-block;
+    background-color: #1f5d75;
+    color: white;
+    text-decoration: none;
+    padding: 10px 18px;
+    border-radius: 6px;
+}
+
+.add-property-btn:hover {
+    background-color: #17485c;
+}
+
+/* Cards */
+
+.properties-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.property-card {
+    background-color: white;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 3px 12px rgba(0,0,0,0.12);
+}
+
+.property-image {
+    width: 100%;
+    height: 220px;
+    overflow: hidden;
+}
+
+.property-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+.no-image {
+    width: 100%;
+    height: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: #eee;
+    color: #777;
+}
+
+.property-info {
+    padding: 18px;
+}
+
+.property-info h2 {
+    margin-bottom: 15px;
+    font-size: 20px;
+}
+
+.property-info p {
+    margin: 8px 0;
+    font-size: 14px;
+}
+
+.property-status {
+    background-color: #eee;
+    padding: 4px 8px;
+    border-radius: 4px;
+}
+
+/* No properties */
+
+.no-properties {
+    text-align: center;
+    padding: 50px;
+    background-color: white;
+    border-radius: 10px;
+}
+
+.signup-link {
+    text-align: center;
+    margin-top: 10px;
+    font-size: 14px;
+    color: #666;
+}
+
+.signup-link a {
+    color: #204b6b;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.signup-link a:hover {
+    text-decoration: underline;
+}
+
+.property-details{
+    padding:50px 20px;
+    background:#f5f7fa;
+}
+
+.property-details-card{
+    width:1000px;
+    max-width:100%;
+    margin:auto;
+    background:white;
+    border-radius:15px;
+    overflow:hidden;
+    box-shadow:0 5px 20px rgba(0,0,0,0.12);
+}
+
+.property-image{
+    width:100%;
+    height:420px;
+}
+
+.property-image img{
+    width:100%;
+    height:100%;
+    object-fit:cover;
+    display:block;
+}
+
+.property-info{
+    padding:35px 40px;
+}
+
+.property-info h1{
+    font-size:32px;
+    color:#204b6b;
+    margin:0 0 10px;
+}
+
+.property-info h2{
+    font-size:24px;
+    color:#2c6e49;
+    margin:0 0 30px;
+}
+
+.property-info p{
+    font-size:16px;
+    color:#555;
+    margin:13px 0;
+}
+
+.property-info strong{
+    color:#204b6b;
+}
+
+.property-description,
+.property-contact{
+    margin-top:30px;
+    padding-top:25px;
+    border-top:1px solid #ddd;
+}
+
+.property-description h3,
+.property-contact h3{
+    font-size:21px;
+    color:#204b6b;
+    margin:0 0 15px;
+}
+
+.property-description p{
+    line-height:1.7;
+}
+
+.property-contact p{
+    margin:10px 0;
+}
+/* Responsive */
+
+@media (max-width: 900px) {
+    .properties-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 600px) {
+    .properties-container {
+        grid-template-columns: 1fr;
+    }
+
+    .my-properties-header {
+        flex-direction: column;
+        gap: 15px;
+    }
+}
